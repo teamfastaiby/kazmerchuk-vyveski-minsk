@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Калькулятор стоимости вывески — расчёт по прайсу</title>
+<meta name="description" content="Онлайн-калькулятор стоимости вывески, светового короба, баннера и букв в Минске: выберите изделие и размеры, получите предварительную цену по прайсу.">
+<meta property="og:title" content="Калькулятор стоимости вывески — расчёт по прайсу">
+<meta property="og:description" content="Онлайн-калькулятор стоимости вывески, светового короба, баннера и букв в Минске: выберите изделие и размеры, получите предварительную цену по прайсу.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Onest:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23141018'/%3E%3Crect x='7' y='14' width='26' height='13' rx='3' fill='none' stroke='%23FF2D6F' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="hd"><div class="wrap"><div class="hd__in">
+<a class="logo" href="index.html"><svg viewBox="0 0 40 40" fill="none"><rect x="2" y="11" width="36" height="18" rx="4" stroke="#FF2D6F" stroke-width="2.6"/><path d="M9 20h6M19 20h6M29 20h3" stroke="#141018" stroke-width="2.6" stroke-linecap="round"/><path d="M8 29v4M32 29v4" stroke="#141018" stroke-width="2.4" stroke-linecap="round"/></svg><span><b>Казмерчук О.В.</b><span>вывески · буквы · короба</span></span></a>
+<nav class="nav"><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="ceny.html">Цены</a><a href="kalkulyator.html" class="on">Калькулятор</a><a href="kak-rabotaem.html">Как работаем</a><a href="kontakty.html">Контакты</a></nav>
+<a class="hd__tel" href="tel:+375255069612">+375 (25) 506-96-12</a>
+<button class="bur" aria-label="Меню"><i></i></button>
+</div></div>
+<nav class="mnav"><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="ceny.html">Цены</a><a href="kalkulyator.html" class="on">Калькулятор</a><a href="kak-rabotaem.html">Как работаем</a><a href="kontakty.html">Контакты</a><a href="tel:+375255069612">Позвонить: +375 (25) 506-96-12</a></nav>
+</header>
+<section class="hero" style="padding:clamp(26px,3.6vw,48px) 0"><div class="wrap"><div class="hero__grid">
+<div>
+<div class="mono r" style="margin-bottom:14px">Калькулятор</div>
+<h1 class="r" style="max-width:16ch">Посчитайте стоимость вывески</h1>
+<p class="lead r d1" style="margin-top:16px;max-width:52ch">Выберите изделие, укажите размеры — увидите предварительную цену по прайсу. Точную сумму, материалы и сроки подтвержу после замера.</p>
+<div class="btns r d2"><a class="btn btn--p" href="https://wa.me/375255069612">Написать в WhatsApp</a><a class="btn btn--g" href="tel:+375255069612">Позвонить</a></div>
+</div>
+<div class="hero__fig r d1"><img src="assets/img/mount.jpg" alt="Монтаж вывески" width="900" height="760"></div>
+</div></div></section><section class="sec sec--white" id="calc"><div class="wrap">
+<div class="shd r"><div><div class="mono" style="margin-bottom:12px">Расчёт за 5 минут</div><h2>Смета по вашим размерам</h2></div><p>Базовые расценки из прайса. Если нужен нестандарт — опишите задачу в WhatsApp, посчитаю вручную.</p></div>
+<div class="calc r">
+<div class="calc__f">
+<div class="fld"><label for="cItem">Что нужно</label><select id="cItem"></select></div>
+<div class="fld__row" id="fArea"><div class="fld"><label for="cW">Ширина, м</label><input id="cW" type="number" min="0" step="0.1" value="3" inputmode="decimal"></div><div class="fld"><label for="cH">Высота, м</label><input id="cH" type="number" min="0" step="0.1" value="0.8" inputmode="decimal"></div></div>
+<div class="fld__row" id="fLet" style="display:none"><div class="fld"><label for="cHh">Высота буквы, см</label><input id="cHh" type="number" min="0" step="1" value="30" inputmode="numeric"></div><div class="fld"><label for="cQq">Количество букв</label><input id="cQq" type="number" min="1" step="1" value="6" inputmode="numeric"></div></div>
+<div class="fld__row" id="fCount" style="display:none"><div class="fld"><label for="cQ">Количество</label><input id="cQ" type="number" min="1" step="1" value="1" inputmode="numeric"></div></div>
+<div class="fld__row" id="fLen" style="display:none"><div class="fld"><label for="cL">Длина, пог. м</label><input id="cL" type="number" min="0" step="0.1" value="5" inputmode="decimal"></div></div>
+</div>
+<div class="calc__out">
+<div class="mono">Предварительная стоимость</div>
+<div class="calc__sum" id="cSum">от 0 <small>р.</small></div>
+<div class="calc__d" id="cDet"></div>
+<button class="btn" id="cGo" type="button">Уточнить в WhatsApp</button>
+</div>
+</div>
+<p class="note">Калькулятор считает по базовым ценам прайса. Световая часть, каркас, крепёж и монтаж на высоте считаются отдельно.</p>
+</div></section><section class="sec"><div class="wrap"><div class="shd r"><div><div class="mono" style="margin-bottom:12px">Что учесть</div><h2>Что не входит в базовую цену</h2></div><p>Эти строки всегда обсуждаются отдельно, чтобы в смете не было сюрпризов.</p></div>
+ <div class="cards" style="grid-template-columns:repeat(3,1fr)">
+ <article class="card r"><div class="card__n">01</div><h3>Световая часть</h3><p>LED-модули, блоки питания, контражур. Стоимость зависит от площади и яркости.</p></article>
+ <article class="card r d1"><div class="card__n">02</div><h3>Каркас и крепёж</h3><p>Металлокаркас, кронштейны, анкеры под конкретное основание фасада.</p></article>
+ <article class="card r d2"><div class="card__n">03</div><h3>Высота и доступ</h3><p>Работа с подъёмника, ночные работы, согласование доступа к фасаду.</p></article>
+ </div></div></section><section class="cta"><div class="wrap"><div class="cta__grid r">
+<div><h2>Пришлите размеры — посчитаю точно</h2><p>Скиньте фото фасада и желаемые размеры: вернусь с точной сметой и сроком изготовления.</p></div>
+<div class="btns"><a class="btn" href="https://wa.me/375255069612">Написать в WhatsApp</a><a class="btn" style="background:none;border-color:#fff;color:#fff" href="tel:+375255069612">Позвонить</a></div>
+</div></div></section><section class="sec sec--dark" id="zayavka"><div class="wrap"><div class="split">
+<div><div class="mono" style="margin-bottom:12px">Заявка</div><h2>Оставьте заявку</h2><p style="margin-top:12px;color:rgba(255,255,255,.8)">Опишите, что нужно: вывеска, буквы, короб, оклейка. Ответим и посчитаем.</p>
+<ul class="chk" style="margin-top:22px"><li>Расчёт по вашим размерам, без «средних» цен</li><li>Макет в векторе бесплатно при заказе изготовления</li><li>Согласование и паспортизация в Минске</li></ul></div>
+<form class="form" data-wa>
+<div class="fld"><label for="fName">Имя</label><input id="fName" name="Имя" required placeholder="Как к вам обращаться"></div>
+<div class="fld"><label for="fPhone">Телефон</label><input id="fPhone" name="Телефон" required placeholder="+375" inputmode="tel"></div>
+<div class="fld"><label for="fTask">Что нужно</label><textarea id="fTask" name="Задача" placeholder="Например: световой короб 4 × 0,8 м на фасад магазина"></textarea></div>
+<button class="btn btn--p" type="submit">Отправить в WhatsApp</button>
+<div class="form__ok">Заявка собрана в WhatsApp — осталось нажать «Отправить» в чате.</div>
+</form>
+</div></div></section>
+<footer class="ft"><div class="wrap">
+<div class="ft__grid">
+<div><h4>ИП Казмерчук О.В.</h4><p>Изготовление вывесок, объёмных букв и световых коробов в Минске. Собственное производство, без посредников. Замер, макет, согласование, монтаж.</p></div>
+<div><h4>Разделы</h4><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="ceny.html">Цены</a><a href="kalkulyator.html" class="on">Калькулятор</a><a href="kak-rabotaem.html">Как работаем</a><a href="kontakty.html">Контакты</a></div>
+<div><h4>Контакты</h4><p><a href="tel:+375255069612">+375 (25) 506-96-12</a><br><a href="https://wa.me/375255069612">WhatsApp</a><br>площадь Старый Аэропорт, 2, Минск</p></div>
+</div>
+<div class="ft__bot"><span>© <span data-year>2026</span> ИП Казмерчук О.В. · наружная реклама, Минск</span><span>Цены указаны в белорусских рублях</span></div>
+</div></footer>
+<div class="mbar"><a class="p" href="tel:+375255069612">Позвонить</a><a href="https://wa.me/375255069612">WhatsApp</a></div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
